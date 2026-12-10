@@ -95,7 +95,7 @@
             </inertial>
             <visual>
                 <geometry>
-                    <mesh filename="package://robotiq_description/meshes/visual/hand_e_c10/base.stl" />
+                    <mesh filename="package://robotiq_description/meshes/visual/hand_e_c10/base.glb" />
                 </geometry>
                 <material name="">
                     <color rgba="0.1 0.1 0.1 1" />
@@ -129,7 +129,7 @@
                 </inertial>
                 <visual>
                     <geometry>
-                        <mesh filename="package://robotiq_description/meshes/visual/hand_e_c10/finger.stl" />
+                        <mesh filename="package://robotiq_description/meshes/visual/hand_e_c10/finger.glb" />
                     </geometry>
                     <material name="">
                         <color rgba="0.7 0.7 0.7 1" />
