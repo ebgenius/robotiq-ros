@@ -48,7 +48,7 @@
         </xacro:if>
         <xacro:property name="long_stroke" value="${stroke &gt; 0.075}"/>
         <xacro:property name="mesh_dir" value="${'hand_e_100' if long_stroke else 'hand_e'}"/>
-        <xacro:property name="visual_ext" value="${'stl' if long_stroke else 'dae'}"/>
+        <xacro:property name="visual_ext" value="${'stl' if long_stroke else 'glb'}"/>
         <!-- Position the driver maps to a fully closed gripper: one finger's travel. -->
         <xacro:property name="closed_position" value="${stroke/2 if gripper_closed_position == '' else gripper_closed_position}"/>
         <!-- One finger's top speed: the gap closes at 0.150 m/s with both moving. -->
