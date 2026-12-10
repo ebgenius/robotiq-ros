@@ -1,0 +1,991 @@
+{
+  "meshes": {
+    "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03750000149011612,
+          0.04244299978017807,
+          0.09004399925470352
+        ],
+        "aabb_min": [
+          -0.03750000149011612,
+          -0.04244299978017807,
+          -0.003355999942868948
+        ],
+        "area": 0.0322905986685313,
+        "centroid": [
+          -0.00014046365446500477,
+          0.00014228640181565124,
+          0.033906088547902946
+        ],
+        "digest": "e5c2d6cc997d3e1b030dacc023706cd62572c9370d9b7ce51078c071df3b5f1d",
+        "triangles": 30474
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.7979554844957957,
+        11.675932829250437,
+        16.073299422514634
+      ],
+      "normals": "smoothed",
+      "sha256": "6c27f97e2d178ad44997f895fb0708a48a807ac5710d33ec72cd47f6e7eb79c2",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_base_link.dae",
+      "source_sha256": "8deecdf151339d7c4444004edc2d8d67f27ee027e50ae2a5e7fb7b3ebf46a8d0"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_finger_left.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.013500000350177288,
+          0.025810999795794487,
+          0.02397499978542328
+        ],
+        "aabb_min": [
+          -0.013500000350177288,
+          -0.004089999943971634,
+          -0.004040000028908253
+        ],
+        "area": 0.0028009025742612454,
+        "centroid": [
+          -1.233183045414288e-07,
+          0.011430137777976683,
+          0.007756946403526358
+        ],
+        "digest": "3df43c97e9f47e085328c09f2e750abba9068283ab04a7fc900183c7b9fa3a29",
+        "triangles": 3192
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.901135783805674,
+        11.842322556617788,
+        13.41465628831792
+      ],
+      "normals": "smoothed",
+      "sha256": "4feb92b401494be097585ed5750cd68c13de63761b77c13e046ff9ec4b3a4f45",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_finger_left.dae",
+      "source_sha256": "1c209a4375f16694c74a107cfc9f019af203d820caaccb2abf922dfff0cc5821"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_finger_pad_left.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.010999999940395355,
+          0.032749999314546585,
+          0.01915699988603592
+        ],
+        "aabb_min": [
+          -0.010999999940395355,
+          -0.032749999314546585,
+          -7.27195983191293e-18
+        ],
+        "area": 0.00458105514946579,
+        "centroid": [
+          1.220575429317684e-10,
+          -0.00488062965136765,
+          0.005178653645683986
+        ],
+        "digest": "f6a85237bb1d79fddf6cb22e9787b430b92b966ea3d7b82a1538cac10e6c0792",
+        "triangles": 756
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.8075974554440055,
+        7.572915377147619,
+        12.012581940822091
+      ],
+      "normals": "smoothed",
+      "sha256": "4e7b158cb1c813c9a332b251f7f304965af54c36253ec8585efd87ce49e6716a",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_finger_pad_left.dae",
+      "source_sha256": "20ed8dd7c891ca468fe5777c3e4e3c9bbdde29bd582eccc9576e657ebc1a9d77"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_finger_pad_right.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.010999999940395355,
+          0.032749999314546585,
+          0.01915699988603592
+        ],
+        "aabb_min": [
+          -0.010999999940395355,
+          -0.032749999314546585,
+          -8.435370338314675e-18
+        ],
+        "area": 0.00458105514946579,
+        "centroid": [
+          -1.2205754244618257e-10,
+          -0.00488062965136765,
+          0.005178653645683986
+        ],
+        "digest": "bca2e96b56d2b4e7d77279c2069ccb1e9751f540332800d70e8954d04d705ffe",
+        "triangles": 756
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.8075974554440055,
+        7.572915377147619,
+        12.012581940822091
+      ],
+      "normals": "smoothed",
+      "sha256": "bfee4811014f9f2609940aa2b8637980411ef7a314a8ad6d92a6a2fd4d051fdd",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_finger_pad_right.dae",
+      "source_sha256": "54a77a9fd157296ff23765e09c8ed924750fb24564a4ff2999c7612a12d2f18f"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_finger_right.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.013500000350177288,
+          0.004089999943971634,
+          0.02397499978542328
+        ],
+        "aabb_min": [
+          -0.013500000350177288,
+          -0.025810999795794487,
+          -0.004040000028908253
+        ],
+        "area": 0.0028009025742612454,
+        "centroid": [
+          -1.233183045414288e-07,
+          -0.011430137777976683,
+          0.007756946403526358
+        ],
+        "digest": "2f0f45d988d8276d387f9c3b1a436506afea0a43df9a7afb4a6cc9cd9f2ea5e7",
+        "triangles": 3192
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.901135783805674,
+        11.842322556617788,
+        13.41465628831792
+      ],
+      "normals": "smoothed",
+      "sha256": "5a93d1f64496fee8d6f5a8aa1a2a2efe388142e371028c207dfaa84f1f44a476",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_finger_right.dae",
+      "source_sha256": "0f644d828e61ccdd9a6cd516e63d9670fc412617339c55997f2f0ef6f5613a4d"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_knuckle_left.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.01744999922811985,
+          0.0059819999150931835,
+          0.08230700343847275
+        ],
+        "aabb_min": [
+          -0.017550000920891762,
+          -0.07092700153589249,
+          -0.005696000065654516
+        ],
+        "area": 0.008745514143648755,
+        "centroid": [
+          -5.0002392640104796e-05,
+          -0.0322162468625679,
+          0.038107456775561294
+        ],
+        "digest": "e8145627b878b3947925202be19bf411c667cfecc7dffc2a1a22f3c0dc863c49",
+        "triangles": 1846
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        8.012120867549067,
+        12.274071730118814,
+        13.376389298215077
+      ],
+      "normals": "smoothed",
+      "sha256": "15b450f555981e4d35eafb2838d387c8bf0a8975d600ff8a0a9af08adf9581f3",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_knuckle_left.dae",
+      "source_sha256": "26b5ee3f8df1d3b4de25afaf62299cba5b2ce055a52aa848a155312ae2de6ac4"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_knuckle_right.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.01744999922811985,
+          0.07092700153589249,
+          0.08230700343847275
+        ],
+        "aabb_min": [
+          -0.017550000920891762,
+          -0.0059819999150931835,
+          -0.005696000065654516
+        ],
+        "area": 0.008745514143648755,
+        "centroid": [
+          -5.0002392640104796e-05,
+          0.0322162468625679,
+          0.038107456775561294
+        ],
+        "digest": "35a87ed9722f8306d08b43108fc508641e9389eb3d7971d30b735c3c7e81a68a",
+        "triangles": 1846
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        8.012120867549067,
+        12.274071730118814,
+        13.376389298215077
+      ],
+      "normals": "smoothed",
+      "sha256": "9e8c2c27dc02021c8628b686569d3a6273ba62af02ceac77e980ef5040ceb1e8",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_knuckle_right.dae",
+      "source_sha256": "d8d5e76f7e0eabff4ea626cff9780cdfc53dd44e02aab3b2845a070f796fb307"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_outer_finger_left.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.01360000018030405,
+          0.014398000203073025,
+          0.08684200048446655
+        ],
+        "aabb_min": [
+          -0.01360000018030405,
+          -0.041735999286174774,
+          -0.005206000059843063
+        ],
+        "area": 0.009905331050578873,
+        "centroid": [
+          1.2954765581206889e-06,
+          -0.014628537365147385,
+          0.03682887873008356
+        ],
+        "digest": "8c4231faf7dbc22779e760b85a102b8f07734328975ba476c14241717cd6220a",
+        "triangles": 3527
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.910327599243774,
+        12.529264594196011,
+        15.974782635056556
+      ],
+      "normals": "smoothed",
+      "sha256": "52e5b0cd07f87971fa58b08389a6fe014e938721d220c3e47f7636fb10561b51",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_outer_finger_left.dae",
+      "source_sha256": "c8c8ae6a45c1cf03ded8c5bf6d49752770b4f582c0fb240b766286a3713dd49b"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_outer_finger_right.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.01360000018030405,
+          0.041735999286174774,
+          0.08684200048446655
+        ],
+        "aabb_min": [
+          -0.01360000018030405,
+          -0.014398000203073025,
+          -0.005206000059843063
+        ],
+        "area": 0.009905331050578873,
+        "centroid": [
+          1.2954765581206889e-06,
+          0.014628537365147385,
+          0.03682887873008356
+        ],
+        "digest": "358d61f34ddbd672341c6a21ad864d1808b52620c3ec4681b71463f654560223",
+        "triangles": 3527
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.91032759924365,
+        12.529264594196011,
+        15.97537879250955
+      ],
+      "normals": "smoothed",
+      "sha256": "1bc26f3c23aeacf2f2bde4ddb157356efdefe8bcd165be10cc00569dd84ab741",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_outer_finger_right.dae",
+      "source_sha256": "6bb6940753afe3fab82b4912c2406f3cbc797392ea393500ccb7fd4b0f32d84f"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_outer_knuckle_left.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.004699999932199717,
+          -0.0045369998551905155,
+          0.01056899968534708
+        ],
+        "aabb_min": [
+          -0.004699999932199717,
+          -0.03752800077199936,
+          -0.00944599974900484
+        ],
+        "area": 0.0017280239238627996,
+        "centroid": [
+          -2.134938921296681e-19,
+          -0.021521792312555743,
+          -0.0004725573658229583
+        ],
+        "digest": "39b01b9fbc5dfa1b1f162d3506b15f87a391b6821260fddb1601a809265480b8",
+        "triangles": 536
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.00039093324755933115,
+        4.135902703309281,
+        7.6308861222792865
+      ],
+      "normals": "smoothed",
+      "sha256": "b3ad5c2af4cbe2ea0170153eb9353fd0465c961e15c88af9caef255b0fdc9505",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_outer_knuckle_left.dae",
+      "source_sha256": "80a7ee917a2024fd6543ff8cfdf8736c877f9107480993553d5bf664471ef353"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_outer_knuckle_right.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.004699999932199717,
+          0.03752800077199936,
+          0.01056899968534708
+        ],
+        "aabb_min": [
+          -0.004699999932199717,
+          0.0045369998551905155,
+          -0.00944599974900484
+        ],
+        "area": 0.0017280239238627996,
+        "centroid": [
+          -2.134938921296681e-19,
+          0.021521792312555743,
+          -0.0004725573658229583
+        ],
+        "digest": "aaee2eb3a9d77bf8fd66f408057654fb0393d111a3aa06ff851f57a2d6bd0f1e",
+        "triangles": 536
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.00039093324755933115,
+        4.135902703309281,
+        7.6308861222792865
+      ],
+      "normals": "smoothed",
+      "sha256": "b6d3a0ad512d9d376298dba99516bcb9bd7e0375acefb8f4b80da815daa3c5fa",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_outer_knuckle_right.dae",
+      "source_sha256": "5cd65217215506028791ea1122e575e90d94e3c160e5b3dcf2259630b7021b39"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_85/left_finger.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.014080280438065529,
+          0.012799969874322414,
+          0.05315165966749191
+        ],
+        "aabb_min": [
+          -0.014497930184006691,
+          -0.014399940147995949,
+          -0.0062627787701785564
+        ],
+        "area": 0.00740757078166883,
+        "centroid": [
+          0.003528790623358282,
+          -0.0007978538193302566,
+          0.020047705744497678
+        ],
+        "digest": "13e67f73ae98466fe93eb455aef1668287b13940cf2e57427446235b6c1382a5",
+        "triangles": 2930
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.086172319319463,
+        12.784061096868694,
+        16.156583336027964
+      ],
+      "normals": "smoothed",
+      "sha256": "5ad7e043c4a24cb4b9bae0dcc486d362b610c901f2e1075ab0d59e19b37e3907",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_85/left_finger.dae",
+      "source_sha256": "a628d6eee3691ecb95398ffb4a9dd868f409dd7f023c91042fa6f48c1fd261e4"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_85/left_finger_tip.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.005977152846753597,
+          0.012699959799647331,
+          0.05101542919874191
+        ],
+        "aabb_min": [
+          -0.02525860071182251,
+          -0.014299980364739895,
+          -0.005999981891363859
+        ],
+        "area": 0.005860816730463974,
+        "centroid": [
+          -0.014504273268783108,
+          -0.0007991586748252726,
+          0.017577598033795418
+        ],
+        "digest": "48c01acd9beb1d2a1e94cee1bca157cd1b61a957acfa7a38a81987cb43a7f8e7",
+        "triangles": 2618
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.024205889618686,
+        11.898728588363685,
+        16.668957138937245
+      ],
+      "normals": "smoothed",
+      "sha256": "947e9e9cdb5e51ba24aee6a2527288831b620787fa80ca64a9c0d5e0b0a73081",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_85/left_finger_tip.dae",
+      "source_sha256": "6f91b7535e508b3be0d71f787f2f76b95b1a3b52b7830593de88dbafa9f9b282"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_85/left_inner_knuckle.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04315720871090889,
+          0.0176499392837286,
+          0.049418091773986816
+        ],
+        "aabb_min": [
+          -0.005999683868139982,
+          -0.01734994910657406,
+          -0.005967735778540373
+        ],
+        "area": 0.005676215810930941,
+        "centroid": [
+          0.018674549008043734,
+          0.00015065202181955786,
+          0.022291004666775905
+        ],
+        "digest": "0e97c979af7a66a460f22dfc02d72e8bebdd985e171b3c9fb1eabf55a09a01d2",
+        "triangles": 1778
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.415930281243994,
+        12.854411592564244,
+        14.998077637997048
+      ],
+      "normals": "smoothed",
+      "sha256": "e8e9bbd4c9f6eb8e35dc0e6ecb3cc640b8fcd122748ff99f9562e9e30d63b1df",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_85/left_inner_knuckle.dae",
+      "source_sha256": "489930e1fa9e31863ca10e808cab70f71f5657e57c48d96e1ee44c05ad3a7fba"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_85/left_knuckle.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03752480819821358,
+          0.008449970744550228,
+          0.010250980034470558
+        ],
+        "aabb_min": [
+          -0.007599948905408382,
+          -0.008049963973462582,
+          -0.009716272354125977
+        ],
+        "area": 0.002496766460768187,
+        "centroid": [
+          0.015066481529392595,
+          0.00019997865248318563,
+          -0.0006647885830984211
+        ],
+        "digest": "a8610909c732a3efd6961fbda95affa3358ce9b4c31c7b76fa0b7085be96832d",
+        "triangles": 1216
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.107151292062328,
+        14.994946581914217,
+        16.152502602742747
+      ],
+      "normals": "smoothed",
+      "sha256": "e7394b8ae988a064424d08fe13d973c7b3821c734df1b55656d2b6a8a9b700c5",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_85/left_knuckle.dae",
+      "source_sha256": "74748bb60549f04137088b5acf210abca8f3d60c47978fd6859d52ee3f29237f"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_85/right_finger.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.014497930184006691,
+          0.01359998993575573,
+          0.05315165966749191
+        ],
+        "aabb_min": [
+          -0.014080280438065529,
+          -0.01359998993575573,
+          -0.0062627787701785564
+        ],
+        "area": 0.007407577557773047,
+        "centroid": [
+          -0.0035287869911609197,
+          -2.1387356774688875e-06,
+          0.020047700060146834
+        ],
+        "digest": "d41636770998a95229b9cde3cea4b4ddd154decfa119409e773617d043e7d42f",
+        "triangles": 2930
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.145394990354317,
+        12.853900494525996,
+        16.148572806867197
+      ],
+      "normals": "smoothed",
+      "sha256": "171ec5bd42ead15ba8115d502a3ddb56f866a269876c69fdc3eeaca9dd13124f",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_85/right_finger.dae",
+      "source_sha256": "95fa880274a06f28e8f1ed4b6fb47a8f0753adb47b2346d590a2932b04cab443"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_85/right_finger_tip.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.02525860071182251,
+          0.013549979776144028,
+          0.05101542919874191
+        ],
+        "aabb_min": [
+          -0.005977152846753597,
+          -0.013449960388243198,
+          -0.005999981891363859
+        ],
+        "area": 0.005860816613132936,
+        "centroid": [
+          0.014504273148581022,
+          4.915703602664116e-05,
+          0.017577597159177134
+        ],
+        "digest": "1a885273396cc9cd6038ede964c31e2128286fe222be880615dfd6b373a0aa36",
+        "triangles": 2618
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.022873997182193,
+        11.886363173669736,
+        16.668957138937245
+      ],
+      "normals": "smoothed",
+      "sha256": "2b40ebe075f197a66ecf628496d91b18d6cb9570cac95dce82a7cd10ba4817b4",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_85/right_finger_tip.dae",
+      "source_sha256": "9de6d3e0bcab48d362bdbe7fdfb9bbd6e02c4f7e69467ecacda1661529574cd5"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_85/right_inner_knuckle.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.005999683868139982,
+          0.017549989745020866,
+          0.049418091773986816
+        ],
+        "aabb_min": [
+          -0.04315720871090889,
+          -0.017449969425797462,
+          -0.005967735778540373
+        ],
+        "area": 0.005676220037811169,
+        "centroid": [
+          -0.019137141957650382,
+          5.0662810158383065e-05,
+          0.021895156836967
+        ],
+        "digest": "2d4c93f72d35867e4ffa8236bf185695520905e15f7d2f686643715b4eb7b6d5",
+        "triangles": 1778
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.415316699193801,
+        12.853800239725015,
+        14.997689601096532
+      ],
+      "normals": "smoothed",
+      "sha256": "f7c9c43838802aacd7fbaf1db501257329492f1da75c9fd6b533207bc061760b",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_85/right_inner_knuckle.dae",
+      "source_sha256": "4722f4399f6ebfceedbb9bcaf0f41ad1ea676f0d5be2137367eb468f10f119ae"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_85/right_knuckle.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.007599948905408382,
+          0.008449970744550228,
+          0.010250980034470558
+        ],
+        "aabb_min": [
+          -0.03752480819821358,
+          -0.008049963973462582,
+          -0.009716272354125977
+        ],
+        "area": 0.0024967664607681876,
+        "centroid": [
+          -0.015066481529393163,
+          0.00019997865986860915,
+          -0.0006647885830983034
+        ],
+        "digest": "6b144b59bae0d5cd19d49f0bff633d68aa1366d0b1f7f24edae9c79b82fdafa8",
+        "triangles": 1216
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.107033213109026,
+        14.994835584163505,
+        16.152533954847286
+      ],
+      "normals": "smoothed",
+      "sha256": "d123c339bb4afd76b3b6cdc5ae7137f0ac6c02e6bc7870acb2c1f34c1eece706",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_85/right_knuckle.dae",
+      "source_sha256": "0385f39dcd9b06379b703ead59d779b70497a693819cf61134a2a742a293df16"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_85/robotiq_base.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04244296997785568,
+          0.037499960511922836,
+          0.0899999663233757
+        ],
+        "aabb_min": [
+          -0.04244333133101463,
+          -0.037499960511922836,
+          -0.0033394088968634605
+        ],
+        "area": 0.032224023776098565,
+        "centroid": [
+          -0.0001396699739034392,
+          -0.00013736551509572223,
+          0.03388861351906253
+        ],
+        "digest": "5c70cde5582ec0cee1c27acf5c5a465f291c83fc94a3255e4e5144bc556e78b5",
+        "triangles": 29278
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.115223104713902,
+        11.966954835949602,
+        16.796887464314008
+      ],
+      "normals": "smoothed",
+      "sha256": "34fdee41ae6b0358a86b2f2857d1db1f53fea83d0947c34ff141c329c75e8816",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_85/robotiq_base.dae",
+      "source_sha256": "0b5445324cd6b7afe396f023e1fed6a35240a13e5ac92bc91e28ea16d75eae8d"
+    },
+    "grippers/robotiq_description/meshes/visual/2f_85/ur_to_robotiq_adapter.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.037499960511922836,
+          0.037499960511922836,
+          0.01389998011291027
+        ],
+        "aabb_min": [
+          -0.037499960511922836,
+          -0.037499960511922836,
+          -0.0029999609105288982
+        ],
+        "area": 0.01392019012927288,
+        "centroid": [
+          0.00014502058310009037,
+          8.479623238518884e-07,
+          0.005370419423849938
+        ],
+        "digest": "3d47e5b9664980911093357622c5d148e6eeaa7c5d022942d411ec35b257defa",
+        "triangles": 2644
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.1366518871532616,
+        2.4610925053783044,
+        5.016536071178946
+      ],
+      "normals": "smoothed",
+      "sha256": "a1a88da0fef01fd5ed1c294eb943cc61614c0c1dcbf261c6023ef58126b47b88",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/2f_85/ur_to_robotiq_adapter.dae",
+      "source_sha256": "1a8f4a8dee1a8c9773123986c34d7ba52564d06067b3a59eba6660c929dd7628"
+    },
+    "grippers/robotiq_description/meshes/visual/hand_e/hand-e.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03752249851822853,
+          0.005100000184029341,
+          0.03750000149011612
+        ],
+        "aabb_min": [
+          -0.03752249851822853,
+          -0.0989999994635582,
+          -0.03750000149011612
+        ],
+        "area": 0.053101347680498595,
+        "centroid": [
+          0.0003302032357626838,
+          -0.05679116266585253,
+          9.021480652400601e-05
+        ],
+        "digest": "18e69e6e3bc0be8acd09b142b5a4ce29827003d68386a187fec5bd290fe2be7c",
+        "triangles": 9545
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.498512275062479,
+        12.531895144099884,
+        27.85013014748868
+      ],
+      "normals": "smoothed",
+      "sha256": "fbb0f367a7ab29fefa27ce182e2bf88542b14971870667eb2b101091d400526e",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/hand_e/hand-e.dae",
+      "source_sha256": "d592a58561abd6134231e49e8f709ebcba9a717006949ae5c46748c457fd143c"
+    },
+    "grippers/robotiq_description/meshes/visual/hand_e/left_finger.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03368600085377693,
+          0.02095000073313713,
+          0.04699999839067459
+        ],
+        "aabb_min": [
+          -0.011513999663293362,
+          -0.010490000247955322,
+          -0.01489999983459711
+        ],
+        "area": 0.00612990699818388,
+        "centroid": [
+          0.0032416894627793446,
+          0.007280070589159225,
+          0.0071771516562290786
+        ],
+        "digest": "cc07d48509141012796a35cedb3661a0239d54e3c9fed80c3099b0e7c4e460bc",
+        "triangles": 2756
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.5094048402083402,
+        4.8018886823817315,
+        5.342370994164297
+      ],
+      "normals": "smoothed",
+      "sha256": "c9cd01cfd650ecf2e9b63156a6863097b0c5d55f3a5e5db9b061f6c07441dd5f",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/hand_e/left_finger.dae",
+      "source_sha256": "e7175e6928163e307e5803b022dda9c379ac6f548c09802df0b3c9e54eb2ac74"
+    },
+    "grippers/robotiq_description/meshes/visual/hand_e/right_finger.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.011513999663293362,
+          0.010490000247955322,
+          0.04699999839067459
+        ],
+        "aabb_min": [
+          -0.03368600085377693,
+          -0.02095000073313713,
+          -0.01489999983459711
+        ],
+        "area": 0.0061306280645323655,
+        "centroid": [
+          -0.0032418558008512634,
+          -0.0072805669711358545,
+          0.007176987762446192
+        ],
+        "digest": "2efce4708c9e0a8bb69a0014c315aca69539d6e15179d43c34ffa8498d7be0ee",
+        "triangles": 5590
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.7244260845616248,
+        3.606718143961915,
+        10.443096905099653
+      ],
+      "normals": "smoothed",
+      "sha256": "83a512e28a5ed2fc49d87200f7e9ff1189988bef8fc7c71b7f6625af57f58b32",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/hand_e/right_finger.dae",
+      "source_sha256": "d88385dc360cfc81a1b4914b99c3274f7b0313c0e71d86684629223a62cfae66"
+    },
+    "grippers/robotiq_description/meshes/visual/hand_e_100/hand-e.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0625,
+          0.03750000149011612,
+          0.09920000284910202
+        ],
+        "aabb_min": [
+          -0.0625,
+          -0.03750000149011612,
+          -0.0031999999191612005
+        ],
+        "area": 0.07002384182167193,
+        "centroid": [
+          0.00016236265642177925,
+          -4.2451577219632684e-05,
+          0.058684660057403484
+        ],
+        "digest": "4eafa272e48a20983ad5a2bcce9a91995cc386004b1b665f771a3a9c69d2bbe5",
+        "triangles": 77680
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.015250072045595,
+        5.215484741376146,
+        14.741526594650935
+      ],
+      "normals": "smoothed",
+      "sha256": "ddcd98e2677439b7c45a86bffadead51d6170d9fad7958a6823a1ed295bfe427",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/hand_e_100/hand-e.stl",
+      "source_sha256": "ef2c929d5eeca534be177d0957b59de9a372e7116eec383c926b70b7d49fcbb2"
+    },
+    "grippers/robotiq_description/meshes/visual/hand_e_100/left_finger.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.05808858945965767,
+          0.02095000073313713,
+          0.047200001776218414
+        ],
+        "aabb_min": [
+          -0.012897410430014133,
+          -0.011989999562501907,
+          -0.014700000174343586
+        ],
+        "area": 0.01169982108125818,
+        "centroid": [
+          0.006469012607419662,
+          0.0069105889809718745,
+          0.010672605829773193
+        ],
+        "digest": "cd443b4a0c453a357cd1af0a1bc8070fa75166c65546681567b8dab1552426c4",
+        "triangles": 15847
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.0315743235012054,
+        6.80670934906885,
+        15.605951415809109
+      ],
+      "normals": "smoothed",
+      "sha256": "935c3e65accaa3850ca15321d8fe4b68ab458331628d95dc34de9624eb817fca",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/hand_e_100/left_finger.stl",
+      "source_sha256": "1660038920baed6c00fc567b12c887c5e5790b3dbc2ecf2cbd1e7a7b317fbea4"
+    },
+    "grippers/robotiq_description/meshes/visual/hand_e_100/right_finger.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.012897410430014133,
+          0.011989999562501907,
+          0.047200001776218414
+        ],
+        "aabb_min": [
+          -0.05808858945965767,
+          -0.02095000073313713,
+          -0.014700000174343586
+        ],
+        "area": 0.011614931515601465,
+        "centroid": [
+          -0.006563751072144505,
+          -0.0069635170201695715,
+          0.010557663316472196
+        ],
+        "digest": "689aabbb7a4f9adeb7003931286975c5427c2f04afe0deb3a91dffae9d6849f0",
+        "triangles": 15913
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.03094524766435,
+        6.782870810243136,
+        15.54169428154155
+      ],
+      "normals": "smoothed",
+      "sha256": "66ce89148e0aaadd5e00d0c540e7a3f1dc21b5c7ba2d5b3a9a4000b72edf0944",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/hand_e_100/right_finger.stl",
+      "source_sha256": "2993e391243058f02acf511d2d9718929f82d57e4f0d06b6236b32d17118842c"
+    },
+    "grippers/robotiq_description/meshes/visual/hand_e_c10/base.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04999197646975517,
+          0.04999081417918205,
+          0.11524970829486847
+        ],
+        "aabb_min": [
+          -0.0499783456325531,
+          -0.04998941719532013,
+          -0.005074693355709314
+        ],
+        "area": 0.0993952276856857,
+        "centroid": [
+          4.252915175636258e-05,
+          -4.732506710866108e-05,
+          0.06509864808570662
+        ],
+        "digest": "722dbc66f0863e02d161b09e4610c4422843e696b0e71e58f0617f283ba06af7",
+        "triangles": 10000
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.5873669512364104,
+        13.070198182324214,
+        22.86786834688672
+      ],
+      "normals": "smoothed",
+      "sha256": "368d2ef1a27db31fd78f4696ce0522a359765ad1748f9c5625ac8a2b09debdd8",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/hand_e_c10/base.stl",
+      "source_sha256": "6b5eb1938c2c75301e21144cb3bb885b9b0b73c30fca3cbbcd6b31b7accf7944"
+    },
+    "grippers/robotiq_description/meshes/visual/hand_e_c10/finger.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.069205641746521,
+          0.0075006973929703236,
+          0.15476571023464203
+        ],
+        "aabb_min": [
+          0.01933419331908226,
+          -0.00749930227175355,
+          0.09836570918560028
+        ],
+        "area": 0.00914662691584652,
+        "centroid": [
+          0.04657191918809394,
+          -4.248830666956863e-05,
+          0.12280761224530957
+        ],
+        "digest": "4ecad86a82f200d8317e054902b5a52a8d51109c221b8ed61df937dda0269344",
+        "triangles": 3000
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.365657634492086,
+        12.588491995837646,
+        22.679288864704887
+      ],
+      "normals": "smoothed",
+      "sha256": "2d710f89e2900db3fb192da92fc41177e757ec252fab7edcf0a5eaf849644a94",
+      "smooth_angle": 30.0,
+      "source": "grippers/robotiq_description/meshes/visual/hand_e_c10/finger.stl",
+      "source_sha256": "a2fa22f8d29a76f8e986ad01ca0922aec40d49faf690af7299464b28f485e932"
+    }
+  },
+  "schema": 2
+}
