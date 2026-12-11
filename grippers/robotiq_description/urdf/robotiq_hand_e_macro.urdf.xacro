@@ -48,10 +48,6 @@
         </xacro:if>
         <xacro:property name="long_stroke" value="${stroke &gt; 0.075}"/>
         <xacro:property name="mesh_dir" value="${'hand_e_100' if long_stroke else 'hand_e'}"/>
-        <!-- The 0.100 base keeps its STL visual for now: its GLB is one 77,680-face primitive on fewer than
-             65,536 vertices, which crashes RViz on Jazzy before 14.1.25 (ros2/rviz#1914). It switches once
-             meshkit splits such primitives (ebgenius/kinema_catalog#68). The fingers load GLB at both strokes. -->
-        <xacro:property name="base_visual_ext" value="${'stl' if long_stroke else 'glb'}"/>
         <!-- Position the driver maps to a fully closed gripper: one finger's travel. -->
         <xacro:property name="closed_position" value="${stroke/2 if gripper_closed_position == '' else gripper_closed_position}"/>
         <!-- One finger's top speed: the gap closes at 0.150 m/s with both moving. -->
@@ -98,7 +94,7 @@
             </xacro:if>
             <visual>
                 <geometry>
-                    <mesh filename="package://robotiq_description/meshes/visual/${mesh_dir}/hand-e.${base_visual_ext}" />
+                    <mesh filename="package://robotiq_description/meshes/visual/${mesh_dir}/hand-e.glb" />
                 </geometry>
                 <material name="">
                     <color rgba="0.1 0.1 0.1 1" />

@@ -845,7 +845,7 @@
         14.741526594650935
       ],
       "normals": "smoothed",
-      "sha256": "ddcd98e2677439b7c45a86bffadead51d6170d9fad7958a6823a1ed295bfe427",
+      "sha256": "b09e4291534f8fc2f5e122551bdee5471fd75ee3bf31f0643048dc58521c77a0",
       "smooth_angle": 30.0,
       "source": "grippers/robotiq_description/meshes/visual/hand_e_100/hand-e.stl",
       "source_sha256": "ef2c929d5eeca534be177d0957b59de9a372e7116eec383c926b70b7d49fcbb2"
