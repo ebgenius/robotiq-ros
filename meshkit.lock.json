@@ -718,35 +718,35 @@
       "geometry": {
         "aabb_max": [
           0.03752249851822853,
-          0.005100000184029341,
-          0.03750000149011612
+          0.03750000149011612,
+          0.0989999994635582
         ],
         "aabb_min": [
           -0.03752249851822853,
-          -0.0989999994635582,
-          -0.03750000149011612
+          -0.03750000149011612,
+          -0.005100000184029341
         ],
         "area": 0.053101347680498595,
         "centroid": [
           0.0003302032357626838,
-          -0.05679116266585253,
-          9.021480652400601e-05
+          9.021480652400603e-05,
+          0.05679116266585253
         ],
-        "digest": "18e69e6e3bc0be8acd09b142b5a4ce29827003d68386a187fec5bd290fe2be7c",
+        "digest": "e4ab713cb343c19f3ae7412c6ee319a258374b22d10574b135c7971a3d33bf4a",
         "triangles": 9545
       },
       "materials": "meshkit",
       "meshkit": "0.1.0",
       "normal_deviation": [
         4.498512275062479,
-        12.531895144099884,
-        27.85013014748868
+        12.531895144099924,
+        27.850130147488674
       ],
       "normals": "smoothed",
-      "sha256": "fbb0f367a7ab29fefa27ce182e2bf88542b14971870667eb2b101091d400526e",
+      "sha256": "c6c3740a7bc10560a2dcc451044bd4c221d5819bd0f6dcc1081deefe6c1799a9",
       "smooth_angle": 30.0,
       "source": "grippers/robotiq_description/meshes/visual/hand_e/hand-e.dae",
-      "source_sha256": "d592a58561abd6134231e49e8f709ebcba9a717006949ae5c46748c457fd143c"
+      "source_sha256": "79eef68b55a0de9e682cfe87438481bc47196b850df5d1ba5735aa8c0a9bb524"
     },
     "grippers/robotiq_description/meshes/visual/hand_e/left_finger.glb": {
       "geometry": {
