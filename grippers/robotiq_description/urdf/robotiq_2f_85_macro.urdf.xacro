@@ -24,7 +24,8 @@
         gripper_force_multiplier:=0.5
         gripper_max_speed:=''
         gripper_max_force:=235.0
-        gripper_closed_position:=0.7929">
+        gripper_closed_position:=0.7929
+        tcp_z_offset:=0.163">
 
         <!-- PickNik's names for the topic-based path, released in 1.1.0 and
              deprecated since 1.2.0. sim_isaac keeps its old /isaac_joint_* topic
@@ -331,6 +332,17 @@
             <origin xyz="-0.00563134 0.0 0.04718515" rpy="0 0 0" />
             <mimic joint="${prefix}robotiq_85_left_knuckle_joint" />
             <limit lower="0.0" upper="0.8" velocity="0.5" effort="50" />
+        </joint>
+
+        <!-- Robotiq's TCP ("TCP and Center of Mass of Robotiq Products", V1.1): 174 mm from the robot
+             flange, less the 11 mm coupling, which that figure includes and this frame does not.
+             It is on the axis, where the closed fingertips end.
+             The fingers move along y, as on the Hand-E's tcp_link. -->
+        <link name="${prefix}tcp_link" />
+        <joint name="${prefix}tcp_link_joint" type="fixed">
+            <parent link="${prefix}robotiq_85_base_link" />
+            <child link="${prefix}tcp_link" />
+            <origin xyz="0 0 ${tcp_z_offset}" rpy="0 0 ${-pi/2}" />
         </joint>
     </xacro:macro>
 </robot>
